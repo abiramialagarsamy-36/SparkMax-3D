@@ -1,0 +1,6 @@
+{
+  "name": "EMBERFALL",
+  "description": "High-visual 3D tactical battle royale shooter with custom operator skins, three maps, rotating event modes, real-time WebSocket matchmaking, and server-authoritative anti-cheat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
